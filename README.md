@@ -20,7 +20,9 @@ Visual Augmentation In Scholastic Use (V.A.S.U)
 ### Solution
 
 - AR-Based Learning: AR for immersive learning with AR models & animations. Visualizes molecular structures, reactions, and spatial arrangements.
+  
 - Chatbot for Instant Assistance: AI-powered chatbot to answer chemistry questions and clarify concepts in real time.
+  
 - Integrated with curriculum-based content for accurate, relevant responses.
 
 Techstack :
