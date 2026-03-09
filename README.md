@@ -26,4 +26,7 @@ Solution :
   -AI-powered chatbot to answer chemistry questions and clarify concepts in real time.
   -Integrated with curriculum-based content for accurate, relevant responses.
 
+Techstack :-
+![Techstack](Techstack/V.A.S.U_Techstack.png)
+
   
