@@ -1,4 +1,4 @@
-Visual Augmentation In Scholastic Use (V.A.S.U)
+### Visual Augmentation In Scholastic Use (V.A.S.U)
 
 **Team Members:**
 
@@ -7,7 +7,7 @@ Visual Augmentation In Scholastic Use (V.A.S.U)
 - Dhruvi Kanadiya
 - Akshat Chauhan
 
-  ### Problem Statement
+### Problem Statement
 
 - Expanding Chemistry Curriculum: Class IX & X topics like molecular structures are complex and hard to visualize.
 - Limitations of Traditional Learning: Textbooks & low-quality animations fail to depict dynamic processes like chemical bonding & molecular interactions.
@@ -25,9 +25,9 @@ Visual Augmentation In Scholastic Use (V.A.S.U)
   
 - Integrated with curriculum-based content for accurate, relevant responses.
 
-Techstack :
+### Techstack
 ![Techstack](Techstack/V.A.S.U_Techstack.png)
 
-Video Link :
+### Video Link 
 [V.A.S.U_Video](https://drive.google.com/drive/folders/19ZgCcgwbo0NBpfHsESCfnNqj45ms-Ypr?usp=sharing)
   
