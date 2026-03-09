@@ -1,9 +1,11 @@
 Visual Augmentation In Scholastic Use (V.A.S.U)
 
-Team Members :- Heta Karani
-                Krishnendu Nair
-                Dhruvi Kanadiya
-                Akshat Chauhan
+**Team Members:**
+
+- Heta Karani
+- Krishnendu Nair
+- Dhruvi Kanadiya
+- Akshat Chauhan
 
 Problem Statement :
 
