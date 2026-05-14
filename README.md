@@ -28,6 +28,13 @@
 ### Techstack
 ![Techstack](Techstack/V.A.S.U_Techstack.png)
 
+## 📄 Copyright
+
+This project is officially copyright registered with the **Intellectual Property Office, Government of India**.
+> Certificate No.: LD-20250176814 | Date: 10/11/2025
+
+[![Copyright Certificate](https://img.shields.io/badge/Copyright-Registered-orange)](https://drive.google.com/file/d/1XJPWhK5IQBNw9bXO6LzbkDgyRzNlY99F/view?usp=sharing)
+
 ### Video Link 
 [V.A.S.U_Video](https://drive.google.com/drive/folders/19ZgCcgwbo0NBpfHsESCfnNqj45ms-Ypr?usp=sharing)
   
